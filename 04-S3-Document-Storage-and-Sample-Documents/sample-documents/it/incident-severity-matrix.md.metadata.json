@@ -1,0 +1,11 @@
+{
+  "metadataAttributes": {
+    "department": "it",
+    "classification": "confidential",
+    "allowed_groups": [
+      "it-sec"
+    ],
+    "doc_version": "1.0",
+    "effective_date": "2026-01-01"
+  }
+}

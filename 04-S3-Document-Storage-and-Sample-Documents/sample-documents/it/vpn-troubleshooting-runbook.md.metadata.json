@@ -1,0 +1,11 @@
+{
+  "metadataAttributes": {
+    "department": "it",
+    "classification": "internal",
+    "allowed_groups": [
+      "all-employees"
+    ],
+    "doc_version": "1.0",
+    "effective_date": "2026-01-01"
+  }
+}
